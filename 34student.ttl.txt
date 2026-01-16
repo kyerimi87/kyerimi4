@@ -1,0 +1,59 @@
+@prefix ex: <http://example.org/edu_match/> .
+@prefix schema: <http://schema.org/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+
+# ==========================================
+# 1. 국어 (Korean Language) - 10개 성취기준
+# ==========================================
+ex:KR4_01_01 rdfs:label "[4국01-01] 내용 파악 및 요약" ; ex:subject "국어" ; ex:links ex:EBS_KR_Summary .
+ex:KR4_01_02 rdfs:label "[4국01-02] 원인과 결과 예측" ; ex:subject "국어" ; ex:links ex:EduNet_Logic .
+ex:KR4_01_03 rdfs:label "[4국01-03] 준언어·비언어적 표현" ; ex:subject "국어" ; ex:links ex:YouTube_Communication .
+ex:KR4_01_04 rdfs:label "[4국01-04] 예의 지키며 대화하기" ; ex:subject "국어" ; ex:links ex:NILE_Etiquette .
+ex:KR4_01_05 rdfs:label "[4국01-05] 자신감 있게 발표하기" ; ex:subject "국어" ; ex:links ex:EBS_Presentation .
+ex:KR4_01_06 rdfs:label "[4국01-06] 의견 교환 및 토의" ; ex:subject "국어" ; ex:links ex:SchoolNet_Debate .
+ex:KR4_02_01 rdfs:label "[4국02-01] 유창하게 읽기" ; ex:subject "국어" ; ex:links ex:ReadingDigital_Lib .
+ex:KR4_02_02 rdfs:label "[4국02-02] 중심 생각 파악" ; ex:subject "국어" ; ex:links ex:EBS_MainIdea .
+ex:KR4_02_03 rdfs:label "[4국02-03] 질문하며 읽기" ; ex:subject "국어" ; ex:links ex:Naver_Edu_Reading .
+ex:KR4_02_04 rdfs:label "[4국02-04] 사실과 의견 구분" ; ex:subject "국어" ; ex:links ex:FactCheck_Kids .
+
+# ==========================================
+# 2. 사회 (Social Studies) - 10개 성취기준
+# ==========================================
+ex:SO4_01_01 rdfs:label "[4사01-01] 장소감 나누기" ; ex:subject "사회" ; ex:links ex:GoogleEarth_Local .
+ex:SO4_01_02 rdfs:label "[4사01-02] 더 살기 좋은 곳 탐색" ; ex:subject "사회" ; ex:links ex:Local_Gov_Site .
+ex:SO4_02_01 rdfs:label "[4사02-01] 우리 지역의 지도 읽기" ; ex:subject "사회" ; ex:links ex:NGII_Maps .
+ex:SO4_02_02 rdfs:label "[4사02-02] 우리 지역의 모습 비교" ; ex:subject "사회" ; ex:links ex:Digital_History_Map .
+ex:SO4_03_01 rdfs:label "[4사03-01] 지역의 문화유산 조사" ; ex:subject "사회" ; ex:links ex:Cultural_Heritage_Admin .
+ex:SO4_03_02 rdfs:label "[4사03-02] 지역 유산 보호 노력" ; ex:subject "사회" ; ex:links ex:Museum_Virtual_Tour .
+ex:SO4_04_01 rdfs:label "[4사04-01] 지역의 인물 조사" ; ex:subject "사회" ; ex:links ex:Encyclopedia_Korea .
+ex:SO4_04_02 rdfs:label "[4사04-02] 교통의 변화와 생활" ; ex:subject "사회" ; ex:links ex:Transport_Museum .
+ex:SO4_05_01 rdfs:label "[4사05-01] 생산과 소비의 이해" ; ex:subject "사회" ; ex:links ex:BankOfKorea_Kids .
+ex:SO4_05_02 rdfs:label "[4사05-02] 현명한 선택과 신용" ; ex:subject "사회" ; ex:links ex:FSS_Financial_Edu .
+
+# ==========================================
+# 3. 과학 (Science) - 10개 성취기준
+# ==========================================
+ex:SC4_01_01 rdfs:label "[4과01-01] 여러 가지 물체의 무게" ; ex:subject "과학" ; ex:links ex:ScienceAll_Weight .
+ex:SC4_01_02 rdfs:label "[4과01-02] 저울 없이 무게 비교" ; ex:subject "과학" ; ex:links ex:Science_LevelUp_Lab .
+ex:SC4_01_03 rdfs:label "[4과01-03] 저울 사용법 익히기" ; ex:subject "과학" ; ex:links ex:YouTube_Scale_Manual .
+ex:SC4_01_04 rdfs:label "[4과01-04] 도구(지레, 빗면)의 활용" ; ex:subject "과학" ; ex:links ex:Phet_Simulation .
+ex:SC4_02_01 rdfs:label "[4과02-01] 동물 관찰 및 분류" ; ex:subject "과학" ; ex:links ex:National_Biological_Inst .
+ex:SC4_02_02 rdfs:label "[4과02-02] 동물의 생김새와 환경" ; ex:subject "과학" ; ex:links ex:National_Geographic_Kids .
+ex:SC4_02_03 rdfs:label "[4과02-03] 동물 특징 활용 용품 설계" ; ex:subject "과학" ; ex:links ex:Bionics_Design_Edu .
+ex:SC4_03_01 rdfs:label "[4과03-01] 식물 관찰 및 분류" ; ex:subject "과학" ; ex:links ex:Forest_Service_Plants .
+ex:SC4_03_02 rdfs:label "[4과03-02] 식물의 생김새와 환경" ; ex:subject "과학" ; ex:links ex:Botany_Virtual_Garden .
+ex:SC4_03_03 rdfs:label "[4과03-03] 식물 특징 활용 용품 설계" ; ex:subject "과학" ; ex:links ex:Biomimicry_Study .
+
+# ==========================================
+# 4. 음악 (Music) - 10개 성취기준
+# ==========================================
+ex:MU4_01_01 rdfs:label "[4음01-01] 바른 자세와 주법" ; ex:subject "음악" ; ex:links ex:YouTube_Instrument_Lesson .
+ex:MU4_01_02 rdfs:label "[4음01-02] 장단에 맞춰 노래하기" ; ex:subject "음악" ; ex:links ex:Gugak_Archive_Kids .
+ex:MU4_01_03 rdfs:label "[4음01-03] 리듬꼴과 가락꼴 익히기" ; ex:subject "음악" ; ex:links ex:Art_Education_Net .
+ex:MU4_02_01 rdfs:label "[4음02-01] 음악 요소와 개념 이해" ; ex:subject "음악" ; ex:links ex:Music_Theory_Sim .
+ex:MU4_02_02 rdfs:label "[4음02-02] 음악의 분위기 파악" ; ex:subject "음악" ; ex:links ex:Spotify_Edu_Playlist .
+ex:MU4_02_03 rdfs:label "[4음02-03] 음악의 쓰임 이야기하기" ; ex:subject "음악" ; ex:links ex:Classic_Insight .
+ex:MU4_03_01 rdfs:label "[4음03-01] 소리의 어울림 느끼기" ; ex:subject "음악" ; ex:links ex:Chorus_Harmony_App .
+ex:MU4_03_02 rdfs:label "[4음03-02] 바른 태도로 감상하기" ; ex:subject "음악" ; ex:links ex:Concert_Manner_Guide .
+ex:MU4_03_03 rdfs:label "[4음03-03] 음악적 창의성 표현" ; ex:subject "음악" ; ex:links ex:Chrome_Music_Lab .
+ex:MU4_03_04 rdfs:label "[4음03-04] 생활 속 음악 경험 나누기" ; ex:subject "음악" ; ex:links ex:Digital_Music_Diary .
